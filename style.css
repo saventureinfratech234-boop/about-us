@@ -1,0 +1,119 @@
+.about {
+  padding: 80px 10%;
+  background: #f9f9f9;
+  text-align: center;
+}
+
+.about-header h2 {
+  color: lightskyblue;
+  margin-bottom: 15px;
+}
+
+.about-header p {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.6;
+  margin-bottom: 50px;
+  font-size: 18px;
+}
+
+/* Cards Layout */
+.about-cards {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.about-card {
+  background: #fff;
+  padding: 20px;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+}
+
+.about-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.about-card h3 {
+  color: lightskyblue;
+  margin: 15px 0;
+}
+
+.about-card p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.extra-image {
+  padding: 0;
+}
+
+.extra-image img {
+  height: 100%;
+  min-height: 300px;
+  min-width: 500px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* ================= MOBILE (Tablets & Phones) ================= */
+@media (max-width: 768px) {
+
+  .about {
+    padding: 50px 20px;
+  }
+
+  .about-header h2 {
+    font-size: 26px;
+  }
+
+  .about-header p {
+    font-size: 15px;
+    margin-bottom: 30px;
+  }
+
+  /* Stack cards vertically */
+  .about-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .about-card {
+    width: 100%;
+    max-width: 350px;
+  }
+
+  .about-card img {
+    height: 200px;
+  }
+
+  .about-card h3 {
+    font-size: 20px;
+  }
+
+  .about-card p {
+    font-size: 14px;
+  }
+
+  /* Fix extra image */
+  .extra-image img {
+    min-width: 100%;
+    height: 250px;
+  }
+}
